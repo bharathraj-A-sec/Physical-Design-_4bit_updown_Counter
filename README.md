@@ -27,7 +27,7 @@ Ensure the Synthesis for the target design is complete, and then open a terminal
 • For Innovus tool, a GUI opens, and the terminal also enters the Innovus command prompt, where the tool commands can be entered. 
 
 After importing the Design, Perform the following Physical Design stages:
-<img width="1920" height="1200" alt="Screenshot 2026-11-20 161745" src="https://github.com/user-attachments/assets/caf9f791-6b48-4b3e-a832-c252e4c54d9a" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/06144b78-cae3-406a-9a46-ca79e57a0668" />
 
 → Floor Planning 
 
@@ -50,7 +50,8 @@ o	First, load the netlist. You can browse for the file and select “Top cell : 
 
 o	An MMMC browser Pops Up.
 
-<img width="819" height="670" alt="image" src="https://github.com/user-attachments/assets/12b66c0e-44d0-437e-878e-7620932e7edd" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/fb7077f6-739c-4906-9c99-7a1ceb2fbf67" />
+
 
 The order of adding the MMMC Objects is as follows. 
 
@@ -69,20 +70,22 @@ In order to add any of the objects, make a right click on the corresponding labe
 Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • add slow.lib with a label Slow or any identifier of your own.
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/7ebd6bde-5378-4406-83ee-5b50171c7108" />
 
 ### Fig.1 Add slow Library set
 
 • add fast.lib with a label Fast or any identifier of your own.
 
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 154450" src="https://github.com/user-attachments/assets/466834e3-97c6-41c1-a30c-02e15545a328" />
 
 
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/4f9b1d09-0bf8-4ac1-8ccc-cbfec263a31b" />
 
 ### Fig.2 Add fast Library set
 
 • Adding RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
 
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 154640" src="https://github.com/user-attachments/assets/041310ff-e476-42fd-9f00-32ee9840a2ca" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/58535589-4fba-4874-870e-11342bdcf9d4" />
+
 
 
 
@@ -90,7 +93,9 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • Delay Corners are formed by combining Library Sets with RC Corners.
 
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 155313" src="https://github.com/user-attachments/assets/d51078e2-a382-4699-8f4e-10f44cbcbdb0" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/a084f0d2-2e37-4740-a275-fdabc3546e54" />
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/cd6e61ce-5566-49b4-8845-e2bf35a1caaa" />
+
 
 
 
@@ -98,27 +103,27 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • Similarly, SDC can be read under the MMMC Object of “Constraints”.
 
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 155555" src="https://github.com/user-attachments/assets/c3ec347d-ee1c-4138-8daf-feefd697b80e" />
-
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 155650" src="https://github.com/user-attachments/assets/49a0e837-5af0-4c7c-8277-c240491ca84d" />
-
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/ad98151b-da0e-4c68-91d7-af1c03b28c2e" />
 
 
 
 ### Fig.5 SDC Constraint file
 
 • Analysis Views are formed from combinations of SDC and Delay Corner.
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 155912" src="https://github.com/user-attachments/assets/b54a6483-db12-4674-a8e0-cdf8e64844c8" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/3f64876f-2c31-4bf3-89fb-e37ee67e9a2a" />
 
 
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/0f1859e3-6e3b-4cf8-b98d-58aac70a0cac" />
 
 
 ### Fig.6 Add Analysis View Worstcase & Bestcase
 
 • Once “Best” and “Worst” Analysis views are created, assign them to Setup and Hold.
 
-<img width="1920" height="1200" alt="Screenshot 2026-11-21 161222" src="https://github.com/user-attachments/assets/b54329c1-ba9e-4271-af8e-072b52390ac6" />
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/7d88c02d-242d-4f0f-b806-32acf8b26566" />
 
+
+<img width="1918" height="1195" alt="image" src="https://github.com/user-attachments/assets/c85ce614-e0f0-4337-80b6-7aae72aaa7bb" />
 
 
 ### Fig.7 Add Setup Analysis View & Hold Analysis View
@@ -129,11 +134,12 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • After saving the script, go back to Import Design window and Click “OK” to load your design.
 
-<img width="829" height="504" alt="image" src="https://github.com/user-attachments/assets/9daa96ae-ee07-42a3-804a-58f68763fd55" />
 
 In the Import Design window click the save option to save the Default.globals file
 
 • A rectangular or square box appears in your GUI if and only if all the inputs are read properly.
+
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/303fabe6-d3e6-48ed-9140-9c9683b650e4" />
 
 ### Fig.8 Core area
 
@@ -142,11 +148,11 @@ In the Import Design window click the save option to save the Default.globals fi
 • The horizontal lines running along the width of Core are “Standard Cell Rows”. Every alternate of them are marked indicating alternate VDD and VSS rows. 
 
 • This setup is called “Flipped Standard Cell Rows”.
-<img width="1920" height="1200" alt="Screenshot 2026-12-03 153531" src="https://github.com/user-attachments/assets/ecd1bec3-4e5b-45d5-b0e9-5b9f72e0dc38" />
+
 
 
 ### → Floorplan 
-<img width="1920" height="1200" alt="Screenshot 2026-12-03 153531" src="https://github.com/user-attachments/assets/05f9905d-fcc0-4aa3-a18f-da1a34c1cc41" />
+
 
 #### Steps under Floorplan : 
 
@@ -157,6 +163,10 @@ In the Import Design window click the save option to save the Default.globals fi
 3. Channel Spacing between Core Boundary to IO Boundary
  
 • Select Floorplan → Specify Floorplan to modify/add concerned values to the above Factors. On adding/modifying the concerned values, the core area is also modified.
+
+
+<img width="1915" height="1198" alt="image" src="https://github.com/user-attachments/assets/91f0d4dc-e019-4657-9f67-bfcc30a1b133" />
+
 
 ### Fig.9 Specify Floorplan 
 
@@ -202,13 +212,15 @@ Under Connect Global Net Connects, we create two pins, one for VDD and one for V
 • To perform Special Route, Select Route → Special Route → Add Nets → OK. 
 
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
-<img width="1920" height="1200" alt="Screenshot 2026-12-03 153956" src="https://github.com/user-attachments/assets/2be687cb-6c8a-4dd3-9ca2-44b278b4200e" />
+
+
+<img width="1918" height="1197" alt="image" src="https://github.com/user-attachments/assets/6a4fa0f1-1649-4a7f-8236-73a5ff981905" />
 
 
 ### Fig.10 Power plan 
 
 The complete Power Planning process makes sure Every Standard Cell receives enough power to operate smoothly.
-<img width="1920" height="1200" alt="Screenshot 2026-12-03 161445" src="https://github.com/user-attachments/assets/b7dcf2da-5877-48b7-b57c-773471249709" />
+
 
 
 #### → Placement 
@@ -216,15 +228,15 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 1. The Placement stage deals with Placing of Standard Cells as well as Pins.
     
 2. Select Place → Place Standard Cell → Run Full Placement → Mode → Enable ‘Place I/O Pins’ → OK → OK .
-3. <img width="1920" height="1200" alt="Screenshot 2026-12-03 161629" src="https://github.com/user-attachments/assets/0f2e8216-e7a5-4490-a631-99d895e66f39" />
 
    
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
 
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/3348bac9-3663-48a2-a55d-50f9212001f3" />
+
 ### Fig.11 Placement of standard Cells 
 
 • You can toggle the Layer Visibility from the list on the Right. The List of Layers available are shown on the right under “Layer” tab with colour coding.
-<img width="1920" height="1200" alt="Screenshot 2026-12-03 161612" src="https://github.com/user-attachments/assets/0fa0f674-0628-4ceb-ae03-23590483514f" />
 
 
 
